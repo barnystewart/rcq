@@ -7,6 +7,10 @@ positives) so an expert can grep/triage/jump to it — the same philosophy and t
 **full rule corpus** as the original, but dramatically faster, safer, and
 testable.
 
+## Use of AI
+
+This was developed using Claude Code and Fable/Opus.
+
 ## Terminology
 
 rcq emits two kinds of record, and deliberately does **not** emit "findings":
