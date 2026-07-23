@@ -148,5 +148,5 @@ rejected once corpus portability was weighed); rewrite everything to `\b` only
 
 **Consequences.** Matched spans start at the token (no leading delimiter
 char); the differential compares spans edge-normalised; an authoring
-convention now exists (README "Rules" section). Full record with examples:
+convention now exists ([`rules/README.md`](../rules/README.md)). Full record with examples:
 [`delimiter-correctness.md`](delimiter-correctness.md).

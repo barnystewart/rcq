@@ -372,7 +372,7 @@ treat the numbers as indicative, not a benchmark.
 | Corpus | `rules/*.toml` (≈250 pattern/exclude lines across the phases) |
 | Harness | `scripts/differential.py` (superset contract, span normalisation, allowlist) |
 | Tests | `tests/golden.rs` (`boundary_and_eof_matches`), `tests/fixtures/corpus/boundary_col0.c`, `tests/fixtures/corpus/cred_hash_crypt.txt` |
-| Docs | `README.md` (migration notes, authoring convention), this file |
+| Docs | `docs/differences-from-cq.md` (migration notes), `rules/README.md` (authoring convention), this file |
 
 The rewrite scripts themselves (`stage1_leading.py`, `stage2_trailing.py`,
 `stage3_alternations.py`) were one-shot session tools, run from a scratchpad
