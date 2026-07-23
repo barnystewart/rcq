@@ -1,0 +1,26 @@
+# rcq default scan config — auto-generated from ../cq/cq.py
+
+[skip]
+dirs = ['''/External/''', '''/Samples/''', '''/NuGet/''', '''/i18n/''', '''/li8n/''', '''/node_modules/''', '''/packages/''', '''(?i)/test/''', '''/third_party/''', '''/vendor/''', '''/\.svn/''', '''/\.git/''', '''example''']
+exts = ['''\.DS_Store$''', '''\.css$''', '''\.deps\.json$''', '''\.dll$''', '''\.eot$''', '''\.exe$''', '''\.gif$''', '''\.ico$''', '''\.jar$''', '''\.jpg$''', '''\.min\.js$''', '''\.mov$''', '''\.mp4$''', '''\.png$''', '''\.svg$''', '''\.tif$''', '''\.tiff$''', '''\.ttf$''', '''\.woff$''', '''\.zip$''', '''salt\.7$''']
+
+[extension_groups]
+CFG_FILES = ['''.cfg''', '''.conf''', '''.config''', '''.yaml''', '''.ini''', '''.xml''', '''.json''', '''.txt''']
+CS_FILES = ['''.cs''']
+C_FILES = ['''.c''', '''.h''', '''.cpp''', '''.cxx''', '''.cc''', '''.hpp''']
+DOTNET_FILES = ['''.config''', '''.cs''', '''.vb''', '''.vbs''', '''.xml''']
+GO_FILES = ['''.go''']
+HTM_FILES = ['''.htm''', '''.html''']
+JAVA_FILES = ['''.java''', '''.jsp''']
+JS_FILES = ['''.js''']
+PHP_FILES = ['''.php''', '''.php3''', '''.php4''', '''.php5''', '''.phtml''', '''.inc''', '''.phpt''']
+PL_FILES = ['''.pl''', '''.pm''']
+PY_FILES = ['''.py''']
+RUBY_FILES = ['''.rb''']
+APPLE_FILES = ['''.c''', '''.h''', '''.cpp''', '''.cxx''', '''.cc''', '''.hpp''', '''.swift''', '''.m''', '''.plist''']
+EXTRA_CODE_FILES = ['''.ps1''', '''.pubxml''', '''dockerfile''']
+ALL_CODE_FILES = ['''.cfg''', '''.conf''', '''.config''', '''.yaml''', '''.ini''', '''.xml''', '''.json''', '''.txt''', '''.c''', '''.h''', '''.cpp''', '''.cxx''', '''.cc''', '''.hpp''', '''.config''', '''.cs''', '''.vb''', '''.vbs''', '''.xml''', '''.ps1''', '''.pubxml''', '''dockerfile''', '''.go''', '''.java''', '''.jsp''', '''.js''', '''.php''', '''.php3''', '''.php4''', '''.php5''', '''.phtml''', '''.inc''', '''.phpt''', '''.pl''', '''.pm''', '''.py''', '''.rb''']
+
+# Generated per-C-file as banned_<fn> rules: pattern  \W<fn>\s*\(.{0,99}$
+[banned_functions]
+c_family = ['''_alloca''', '''_ftcscat''', '''_ftcscpy''', '''_getts''', '''_gettws''', '''_i64toa''', '''_i64tow''', '''_itoa''', '''_itow''', '''_makepath''', '''_mbccat''', '''_mbccpy''', '''_mbscat''', '''_mbscpy''', '''_mbslen''', '''_mbsnbcat''', '''_mbsnbcpy''', '''_mbsncat''', '''_mbsncpy''', '''_mbstok''', '''_mbstrlen''', '''_sntscanf''', '''_splitpath''', '''_stprintf''', '''_stscanf''', '''_tccat''', '''_tccpy''', '''_tcscat''', '''_tcscpy''', '''_tcsncat''', '''_tcsncpy''', '''_tcstok''', '''_tmakepath''', '''_tscanf''', '''_tsplitpath''', '''_ui64toa''', '''_ui64tot''', '''_ui64tow''', '''_ultoa''', '''_ultot''', '''_ultow''', '''_vstprintf''', '''_wmakepath''', '''_wsplitpath''', '''alloca''', '''ChangeWindowMessageFilter''', '''CharToOem''', '''CharToOemA''', '''CharToOemBuffA''', '''CharToOemBuffW''', '''CharToOemW''', '''CopyMemory''', '''gets''', '''IsBadCodePtr''', '''IsBadHugeReadPtr''', '''IsBadHugeWritePtr''', '''IsBadReadPtr''', '''IsBadStringPtr''', '''IsBadWritePtr''', '''lstrcat''', '''lstrcatA''', '''lstrcatn''', '''lstrcatnA''', '''lstrcatnW''', '''lstrcatW''', '''lstrcpy''', '''lstrcpyA''', '''lstrcpyn''', '''lstrcpynA''', '''lstrcpynW''', '''lstrcpyW''', '''lstrlen''', '''lstrncat''', '''makepath''', '''memcpy''', '''memcpy''', '''OemToChar''', '''OemToCharA''', '''OemToCharW''', '''RtlCopyMemory''', '''scanf''', '''snscanf''', '''snwscanf''', '''sprintf''', '''sprintfA''', '''sscanf''', '''strcat''', '''strcat''', '''StrCat''', '''strcatA''', '''StrCatA''', '''StrCatBuff''', '''StrCatBuffA''', '''StrCatBuffW''', '''StrCatChainW''', '''StrCatN''', '''StrCatNA''', '''StrCatNW''', '''strcatW''', '''StrCatW''', '''strcpy''', '''StrCpy''', '''strcpyA''', '''StrCpyA''', '''StrCpyN''', '''StrCpyNA''', '''strcpynA''', '''StrCpyNW''', '''strcpyW''', '''StrCpyW''', '''strlen''', '''StrLen''', '''strncat''', '''StrNCat''', '''StrNCatA''', '''StrNCatW''', '''strncpy''', '''StrNCpy''', '''StrNCpyA''', '''StrNCpyW''', '''strtok''', '''swprintf''', '''swscanf''', '''vsnprintf''', '''vsprintf''', '''vswprintf''', '''wcscat''', '''wcscpy''', '''wcslen''', '''wcsncat''', '''wcsncpy''', '''wcstok''', '''wmemcpy''', '''wnsprintf''', '''wnsprintfA''', '''wnsprintfW''', '''wscanf''', '''wsprintf''', '''wsprintf''', '''wsprintfA''', '''wvnsprintf''', '''wvnsprintfA''', '''wvnsprintfW''', '''wvsprintf''', '''wvsprintfA''', '''wvsprintfW''']

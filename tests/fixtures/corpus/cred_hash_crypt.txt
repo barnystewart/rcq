@@ -1,0 +1,4 @@
+# crypt-format hashes: the separators are literal '$', not anchors
+root:$1$saltsalt$q1XVvdgHZaduZoGSGyPYT1:19000:0:99999:7:::
+svc:$6$longsalt$hashhash12345678:19000:0:99999:7:::
+cisco:$8$abcd1234$wxyz5678efgh:0:0:::
