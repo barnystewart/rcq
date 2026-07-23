@@ -1,7 +1,8 @@
 # rcq — Rust CQ
 
-A from-scratch, optimised reimplementation of the [`cq`](../cq) security
-code-scanner: a **high-recall, regex-driven SAST aid for human reviewers**. It
+A from-scratch, optimised reimplementation of Chris Anley's
+[`cq`](https://github.com/chris-anley/cq) security code-scanner: a
+**high-recall, regex-driven SAST aid for human reviewers**. It
 surfaces *every point of interest* as `path:line:matched_text` (accepting false
 positives) so an expert can grep/triage/jump to it — the same philosophy and the
 **full rule corpus** as the original, but dramatically faster, safer, and
