@@ -28,6 +28,7 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
+# Sibling checkout of the original (https://github.com/chris-anley/cq).
 CQ = os.path.normpath(os.path.join(REPO, "..", "cq", "cq.py"))
 RCQ = os.path.join(REPO, "target", "release", "rcq")
 

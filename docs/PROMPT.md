@@ -1,5 +1,14 @@
 # rcq — development kickoff prompt
 
+> **Archived — historical document.** This is the prompt that kicked off rcq's
+> development with Claude Code, preserved verbatim for provenance (it is cited
+> by [`decisions.md`](decisions.md)). Its instructions are long since carried
+> out and in places superseded — e.g. the "exactly 5" Tier-2 claim (see
+> [`differences-from-cq.md`](differences-from-cq.md)) — and its `../cq/SPEC.md`
+> references describe where the spec lived at build time; the spec is now
+> archived in this repo as [`SPEC.md`](SPEC.md). Do not follow this prompt;
+> nothing current cites it as a contract.
+
 > Paste this into a fresh session working in the `rcq/` repo. It is self-contained but points at the
 > authoritative references in the sibling `../cq/` directory.
 

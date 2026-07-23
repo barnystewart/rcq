@@ -2,7 +2,7 @@
 
 The corpus lives in `rules/*.toml` (+ [`config/defaults.toml`](../config/defaults.toml)),
 embedded into the binary at build time and overridable via `--rules`. See the
-schema in [`../../cq/SPEC.md`](../../cq/SPEC.md) Part B.3. 552 line rules + 146
+schema in [`../docs/SPEC.md`](../docs/SPEC.md) Part B.3. 552 line rules + 146
 banned-function generators + 7 filename checks + 7 tool descriptors.
 
 ## Authoring convention

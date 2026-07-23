@@ -7,8 +7,8 @@ migration, with examples.
 
 ## 1. Background: the problem
 
-The corpus inherited from `cq` writes token boundaries as **consumed
-characters**. A rule that wants to flag the token `exec` — but not `reexecute`
+The corpus inherited from [`cq`](https://github.com/chris-anley/cq) writes
+token boundaries as **consumed characters**. A rule that wants to flag the token `exec` — but not `reexecute`
 — was written as:
 
 ```

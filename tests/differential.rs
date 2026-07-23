@@ -21,7 +21,10 @@ fn differential_parity_with_cq_py() {
     let repo = env!("CARGO_MANIFEST_DIR");
     let cq = Path::new(repo).join("..").join("cq").join("cq.py");
     if !cq.exists() {
-        eprintln!("SKIP: original ../cq/cq.py not present");
+        eprintln!(
+            "SKIP: original ../cq/cq.py not present \
+             (clone https://github.com/chris-anley/cq to ../cq to run this test)"
+        );
         return;
     }
     if !have("python3", &["-c", "import regex"]) {

@@ -8,7 +8,7 @@ for detail.
 Format: **Context** (the problem), **Decision**, **Justification**,
 **Alternatives considered**, **Consequences**. Entries marked *(retrospective)*
 record decisions made before this log existed, reconstructed from
-[`../cq/SPEC.md`](../cq/SPEC.md), `PROMPT.md`, and git history.
+[`SPEC.md`](SPEC.md), [`PROMPT.md`](PROMPT.md), and git history.
 
 ---
 

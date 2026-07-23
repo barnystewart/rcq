@@ -1,4 +1,4 @@
-# rcq default scan config — auto-generated from ../cq/cq.py
+# rcq default scan config — auto-generated from the original cq.py (https://github.com/chris-anley/cq)
 
 [skip]
 dirs = ['''/External/''', '''/Samples/''', '''/NuGet/''', '''/i18n/''', '''/li8n/''', '''/node_modules/''', '''/packages/''', '''(?i)/test/''', '''/third_party/''', '''/vendor/''', '''/\.svn/''', '''/\.git/''', '''example''']

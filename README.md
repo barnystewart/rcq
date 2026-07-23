@@ -93,12 +93,16 @@ discussion in [`docs/differences-from-cq.md`](docs/differences-from-cq.md).
 - [`docs/delimiter-correctness.md`](docs/delimiter-correctness.md) — the
   delimiter and crypt-hash fixes, stage by stage.
 - [`docs/future-work.md`](docs/future-work.md) — planned improvements.
+- [`docs/SPEC.md`](docs/SPEC.md) — the original design & extraction spec
+  (archived reference; generated during the analysis of the original tool).
+- [`docs/PROMPT.md`](docs/PROMPT.md) — the development kickoff prompt
+  (archived; provenance only).
 
 ## Tests & benchmark
 
 ```sh
 cargo test                       # rule-compile, golden, fuzz, differential
-python3 scripts/differential.py  # superset-of-cq check vs ../cq/cq.py (needs python `regex`)
+python3 scripts/differential.py  # superset check vs the original (needs it cloned at ../cq; see docs/testing.md)
 ```
 
 **Benchmark** (24,000-file mixed C/Py/PHP/JS tree, 24-core box):
